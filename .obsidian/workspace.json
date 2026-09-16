@@ -1,0 +1,220 @@
+{
+  "main": {
+    "id": "d2975392323b4bac",
+    "type": "split",
+    "children": [
+      {
+        "id": "c1cb9298006cfc03",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "645da3c9ad793fd9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Agent/Note/2503.16416 A Survey on Evaluation of LLM-based Agents.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2503.16416 A Survey on Evaluation of LLM-based Agents"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "343a01ff65b5889f",
+    "type": "split",
+    "children": [
+      {
+        "id": "4ac57a985bb49d6b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7c4c23308c8a3a47",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "6701152f52129d42",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "011da050f82253a1",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "89319e6d34883abe",
+    "type": "split",
+    "children": [
+      {
+        "id": "f962070a4751c982",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7355ab69c354968f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Graph-Augmented Large Language Model Agents——Current Progress and Future Prospects.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Graph-Augmented Large Language Model Agents——Current Progress and Future Prospects 的反向链接列表"
+            }
+          },
+          {
+            "id": "4f5247a46940aa6d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Graph-Augmented Large Language Model Agents——Current Progress and Future Prospects.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Graph-Augmented Large Language Model Agents——Current Progress and Future Prospects 的出链列表"
+            }
+          },
+          {
+            "id": "8a35fb8550ada892",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "8d8588ec26c2594f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "82b3ca46243b2ca8",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Graph-Augmented Large Language Model Agents——Current Progress and Future Prospects.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Graph-Augmented Large Language Model Agents——Current Progress and Future Prospects 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "645da3c9ad793fd9",
+  "lastOpenFiles": [
+    "Agent/Note/Multi-Heuristic Astar.md",
+    "Agent/setup/paper-reading-skills/teacher/agents/openai.yaml",
+    "Agent/setup/paper-reading-skills/teacher/agents",
+    "Agent/setup/paper-reading-skills/assistant/agents/openai.yaml",
+    "Agent/setup/paper-reading-skills/assistant/agents",
+    "Agent/AGENTS.md",
+    "Agent/tmp/skill-validation-deps/_yaml/__pycache__/__init__.cpython-314.pyc",
+    "Agent/tmp/skill-validation-deps/yaml/__pycache__/__init__.cpython-314.pyc",
+    "Agent/tmp/skill-validation-deps/yaml/__pycache__/tokens.cpython-314.pyc",
+    "Agent/tmp/skill-validation-deps/yaml/__pycache__/serializer.cpython-314.pyc",
+    "Agent/tmp/skill-validation-deps/yaml/__pycache__/scanner.cpython-314.pyc",
+    "Agent/tmp/skill-validation-deps/yaml/__pycache__/resolver.cpython-314.pyc",
+    "Agent/setup/paper-reading-skills/assistant/assets/paper-note-template.md",
+    "Agent/setup/paper-reading-skills/teacher/SKILL.md",
+    "Agent/setup/paper-reading-skills/assistant/references/note-writing.md",
+    "Agent/setup/paper-reading-skills/assistant/SKILL.md",
+    "Agent/Note/2405.19119 Can Graph Learning Improve Planning in LLM-based Agents.md",
+    "Agent/Note/2503.09648 A Survey on Trustworthy LLM Agents.md",
+    "Agent/Note/2503.16416 A Survey on Evaluation of LLM-based Agents.md",
+    "2503.16416 A Survey on Evaluation of LLM-based Agents Figure 1.png",
+    "Agent/AGENT.md",
+    "Agent/Note/2507.21407 Graph-Augmented Large Language Model Agents.md",
+    "Agent/Note/论文阅读笔记模板.md",
+    "Agent/Note/Obsidian-Zotero工作流说明.md",
+    "Note/Obsidian-Zotero工作流说明.md",
+    "Note/Zotero-Obsidian安装与实操步骤.md",
+    "Note/论文阅读笔记模板.md",
+    "Note/Graph-Augmented Large Language Model Agents Current Progress and Future Prospects.md",
+    "欢迎.md"
+  ]
+}

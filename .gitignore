@@ -1,0 +1,14 @@
+# Downloaded paper source packages and extracted LaTeX trees.
+/Agent/paper_latex/
+
+# Temporary validation dependencies and language build caches.
+/Agent/tmp/
+__pycache__/
+*.py[cod]
+
+# Local environment files and operating-system metadata.
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

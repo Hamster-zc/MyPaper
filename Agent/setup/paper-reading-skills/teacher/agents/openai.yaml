@@ -1,0 +1,4 @@
+interface:
+  display_name: "teacher"
+  short_description: "围绕论文阅读问题解释概念、推导和举例，使用适合聊天的可读格式"
+  default_prompt: "使用 $teacher 解答我在论文阅读中的问题，通过解释、推导和例子帮助理解，不自动改写笔记。"

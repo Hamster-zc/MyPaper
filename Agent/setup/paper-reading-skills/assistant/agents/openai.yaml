@@ -1,0 +1,4 @@
+interface:
+  display_name: "assistant"
+  short_description: "整理论文与零散笔记，保留用户思考，按内容选择清晰的表达方式"
+  default_prompt: "使用 $assistant 整理我提供的论文材料或笔记，保留我的问题与思考，按输出位置选择格式。"
