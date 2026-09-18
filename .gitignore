@@ -12,3 +12,8 @@ __pycache__/
 !.env.example
 .DS_Store
 Thumbs.db
+
+# Machine-specific Obsidian UI state and cache.
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
